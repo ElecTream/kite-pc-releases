@@ -9,7 +9,7 @@ Kite is a private, no-nonsense web browser for Windows. Under the hood it is Fir
 3. Kite Setup walks you through it: **Next**, then pick whether Kite starts when setup finishes and whether to open Windows' default-apps page to make Kite your browser, then **Install**. It installs for your account only (no admin needed) and takes a moment.
 4. Press **Finish**. The first time Kite opens it shows "Getting Firefox ESR from Mozilla" with a progress bar for about a minute. After that the browser opens. Later, start it from the Start menu: **Kite**.
 
-Already have Kite? Running Kite Setup again updates it to that release. (The release also holds `KitePC-win-Setup.exe`, the plain installer Kite Setup runs for you; Kite's own updates come from it.)
+Already have Kite? Running Kite Setup again updates it to that release.
 
 **If Windows won't let you run it at all:** Smart App Control blocks unsigned apps and has to be off. Check at Settings > Privacy & security > Windows Security > App & browser control > Smart App Control. (Turning it off can't be undone without reinstalling Windows, so only do it if you are happy with that.) A work PC may also refuse unsigned apps; that one is up to your IT.
 
